@@ -1,0 +1,1 @@
+бэк к проекту [тут](https://github.com/muraviev-iv-temp/admin-panel-backend)
